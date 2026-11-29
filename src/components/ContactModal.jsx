@@ -62,7 +62,7 @@ export default function ContactModal({ open, onClose, onGoToBrief }) {
 
             <div className="space-y-3 mb-7">
               <a
-                href="mailto:hello@lingobroz.com"
+                href="mailto:hello.lingooffical@gmail.com"
                 className="flex items-center justify-between p-4 rounded-2xl bg-brand-white hover:bg-brand-accent transition-colors group"
               >
                 <div className="flex items-center gap-3">
@@ -74,7 +74,7 @@ export default function ContactModal({ open, onClose, onGoToBrief }) {
                       Direct Email
                     </div>
                     <div className="font-display font-bold text-base text-ink group-hover:text-brand-primary transition-colors">
-                      hello@lingobroz.com
+                      hello.lingooffical@gmail.com
                     </div>
                   </div>
                 </div>

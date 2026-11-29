@@ -91,8 +91,8 @@ export default function Contact() {
           <div ref={infoRef} className={`pt-2 ${revealClass(infoVisible)}`}>
             <div className="mb-7">
               <div className="font-mono text-[0.72rem] font-bold tracking-[0.16em] uppercase text-slate-muted mb-1">Email</div>
-              <a href="mailto:hello@lingobroz.com" className="font-display text-xl font-bold text-brand-primary hover:text-ink transition-colors">
-                hello@lingobroz.com
+              <a href="mailto:hello.lingooffical@gmail.com" className="font-display text-xl font-bold text-brand-primary hover:text-ink transition-colors">
+                hello.lingooffical@gmail.com
               </a>
             </div>
             <div className="mb-7">
@@ -211,7 +211,7 @@ export default function Contact() {
                 <h3 className="font-display text-3xl font-bold text-ink mb-3">Brief received.</h3>
                 <p className="text-sm text-slate-body leading-relaxed max-w-[44ch] mb-8">
                   Thanks for reaching out! We’ll review your project details and get back to you within 24 hours.
-                  Keep an eye on <strong className="text-ink">hello@lingobroz.com</strong>.
+                  Keep an eye on <strong className="text-ink">hello.lingooffical@gmail.com</strong>.
                 </p>
                 <button onClick={handleReset} className="btn btn-ghost">
                   Send another inquiry

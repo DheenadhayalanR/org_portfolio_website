@@ -41,10 +41,10 @@ export default function Footer({ onOpenContact }) {
                 <ArrowUpRight size={16} className="group-hover:rotate-45 transition-transform duration-300" />
               </button>
               <a
-                href="mailto:hello@lingobroz.com"
+                href="mailto:hello.lingooffical@gmail.com"
                 className="inline-flex items-center gap-2 text-base font-display font-bold text-brand-white hover:text-ink transition-colors"
               >
-                hello@lingobroz.com <ArrowUpRight size={18} />
+                hello.lingooffical@gmail.com <ArrowUpRight size={18} />
               </a>
             </div>
           </div>
